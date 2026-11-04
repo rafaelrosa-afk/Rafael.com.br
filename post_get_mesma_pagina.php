@@ -2,6 +2,11 @@
     Cor: <br>
    <input type="text" name="cor" value=""> <br>
    Tipo: <br>
+
+
+
+
+   
    <input type="text" name="tipo" value=""> <br>
    <input type="submit" value="Cadastrar">
 </form>
